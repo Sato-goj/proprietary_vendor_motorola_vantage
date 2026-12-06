@@ -3373,6 +3373,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/display/qdcm_calib_data_mipi_mot_cmd_boe_1264p_dsc_678.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_mipi_mot_cmd_boe_1264p_dsc_678.json \
     vendor/motorola/vantage/proprietary/vendor/etc/display/qdcm_calib_data_mipi_mot_video_dummy_qhd.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_mipi_mot_video_dummy_qhd.json \
     vendor/motorola/vantage/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
+    vendor/motorola/vantage/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.face.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-st.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
@@ -3461,6 +3462,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libnfc_vendor_extn_st \
+    android.hardware.biometrics.common-V4-ndk_vendor \
+    android.hardware.biometrics.face-V4-ndk_vendor \
+    android.hardware.keymaster-V4-ndk_vendor \
     com.qti.sensor.imx816 \
     com.qti.sensor.mot_imx09a \
     com.qti.sensor.mot_imx882 \
@@ -3629,6 +3633,7 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override \
     displaypanel.default \
     libBSTNodeUtils \
+    libFaceUnlock \
     libPlatformValidatorShared \
     libSNPE \
     libSnpeHtpPrepare \
@@ -3737,10 +3742,12 @@ PRODUCT_PACKAGES += \
     moto-settings \
     com.android.hotwordenrollment.common.util \
     com.motorola.hardware.display.panel-service.xml \
+    face-default_4.xml \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
     capsense_reset \
+    android.hardware.biometrics.face-service.face-isv \
     android.hardware.nfc-service-st \
     com.motorola.hardware.display.panel-service \
     vendor.qti.camera.provider-service_64 \
