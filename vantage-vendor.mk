@@ -3462,9 +3462,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libnfc_vendor_extn_st \
-    android.hardware.biometrics.common-V4-ndk_vendor \
-    android.hardware.biometrics.face-V4-ndk_vendor \
-    android.hardware.keymaster-V4-ndk_vendor \
     com.qti.sensor.imx816 \
     com.qti.sensor.mot_imx09a \
     com.qti.sensor.mot_imx882 \
