@@ -3424,6 +3424,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-mini.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-mini.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-perf.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-wl.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-wl.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_config.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_config.cfg \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
