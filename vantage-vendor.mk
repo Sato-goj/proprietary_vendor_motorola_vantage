@@ -3684,6 +3684,10 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libgdix_afe \
+    libgdix_tsa_vantage \
+    libgdix_tsc \
+    libgdix_tsd \
     libhdr10plus \
     libhdr_impl \
     libhme \
@@ -3750,4 +3754,5 @@ PRODUCT_PACKAGES += \
     com.motorola.hardware.display.panel-service \
     vendor.qti.camera.provider-service_64 \
     mot_vsync_psd \
+    odm_tsc \
     motsettings
