@@ -3416,6 +3416,9 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_felica_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_felica_ds.txt \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_felica_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_felica_ss.txt \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_ss.txt \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/dsp:$(TARGET_COPY_OUT_VENDOR)/etc/te/dsp \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/mdm:$(TARGET_COPY_OUT_VENDOR)/etc/te/mdm \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/vsensors:$(TARGET_COPY_OUT_VENDOR)/etc/te/vsensors \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-aifastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-aifastc.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-camera.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-fastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-fastc.conf \
