@@ -3587,6 +3587,7 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
+    com.motorola.hardware.biometric.fingerprint-V3-ndk \
     com.motorola.hardware.display.panel-V2-ndk \
     com.motorola.hardware.display.panel@1.0 \
     com.qti.camx.chiiqutils \
